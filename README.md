@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-*Add your professional summary above to display it here.*
+Aviation Maintenance Manager and Military Veteran with a Secret Security Clearance and 17 years of proven experience in the United States Army. Accomplished measurable results while leading teams of 10-20 in a dynamic, fast - paced aviation environment.  Possess a comprehensive background in aviation maintenance derived from conducting domestic and global operations in Korea.  Managed risk upon multiple lines to protect assets, property, and equipment valued over $90 M, while meeting the expectations of senior leadership.  Possess extensive knowledge in aviation electrical repair.  Recipient of multiple awards for outstanding performance and professionalism.  Career supported by an Associates of Applied Science in Business Management.
 
 ---
 
