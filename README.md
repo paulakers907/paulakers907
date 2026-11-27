@@ -24,7 +24,15 @@ Military veteran and technical operations professional transitioning into Inform
 
 ## Skills Learned
 
-*Select skills in the builder to display them here.*
+Electrical Systems Diagnostics
+Hardware and Equipment Troubleshooting
+Industrial Automation and Robotics
+Hydraulic and Pneumatic Systems
+Preventive Maintenance
+Technical Inspections
+Equipment Reliability and Diagnostics
+Security and Asset Accountability
+
 
 ---
 
